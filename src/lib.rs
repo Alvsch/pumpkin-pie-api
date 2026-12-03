@@ -147,6 +147,8 @@ pub mod world {
 #[cfg(feature = "mini_message")]
 pub mod mini_message;
 
+pub use pumpkin_plugin_api as raw;
+
 pub use pumpkin_plugin_api::{
     Context, Plugin, PluginMetadata, Result as PumpkinResult, register_plugin, scheduler,
     server::Server,
