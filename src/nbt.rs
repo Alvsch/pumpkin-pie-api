@@ -5,7 +5,7 @@
 
 use std::{collections::BTreeMap, error::Error, fmt};
 
-pub use pumpkin_plugin_api::common::{NbtEntry, NbtTag, NbtTree};
+pub use pumpkin_plugin_api_v0_2::common::{NbtEntry, NbtTag, NbtTree};
 
 /// Maximum nesting accepted when reading; also guards against cycles.
 const MAX_DEPTH: usize = 32;

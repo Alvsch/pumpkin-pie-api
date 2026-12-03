@@ -12,8 +12,8 @@ config = ["dep:serde"]
 mini_message = ["dep:logos"]
 
 [dependencies]
-pumpkin-plugin-api = "0.2.1"
+pumpkin-plugin-api-v0_2 = { git = "https://github.com/Pumpkin-MC/Pumpkin" }
 
 serde = { version = "1.0.229", features = ["derive"], optional = true }
-toml = { version = "1.1.8", optional = true }
+toml = { version = "1.2.3", optional = true }
 logos = { version = "0.16.1", optional = true }

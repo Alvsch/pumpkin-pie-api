@@ -1,4 +1,4 @@
-use pumpkin_plugin_api::permissions;
+use pumpkin_plugin_api_v0_2::permissions;
 
 #[macro_export]
 macro_rules! plugin_metadata_from_cargo {
