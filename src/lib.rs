@@ -7,9 +7,7 @@ pub mod command {
 }
 #[cfg(feature = "config")]
 pub mod config;
-pub mod data {
-    pub use pumpkin_plugin_api::common::{NbtEntry, NbtTag, NbtTree};
-}
+pub mod nbt;
 pub mod event {
     use std::marker::PhantomData;
 
