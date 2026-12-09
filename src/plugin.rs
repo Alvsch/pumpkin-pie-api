@@ -70,6 +70,11 @@ pub enum PluginPermission {
     /// **Warning:** This is a powerful permission.
     NetworkOutbound,
 
+    /// Outbound HTTP connections
+    ///
+    /// Separate from `network.outbound`; uses `wasi:http`
+    HttpOutbound,
+
     /// Allows the plugin to read files within its own data folder (`plugins/<name>`).
     FsReadData,
 
@@ -111,6 +116,7 @@ impl From<PluginPermission> for String {
             }
             PluginPermission::NetworkLoopback => permissions::NETWORK_LOOPBACK,
             PluginPermission::NetworkOutbound => permissions::NETWORK_OUTBOUND,
+            PluginPermission::HttpOutbound => permissions::HTTP_OUTBOUND,
             PluginPermission::FsReadData => permissions::FS_READ_DATA,
             PluginPermission::FsWriteData => permissions::FS_WRITE_DATA,
             PluginPermission::SysEnv => permissions::SYS_ENV,
