@@ -1,4 +1,4 @@
-pub use crate::text::RgbColor;
+pub use pumpkin_plugin_api::text::RgbColor;
 
 pub mod parser;
 pub mod resolver;

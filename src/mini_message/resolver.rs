@@ -1,5 +1,5 @@
 use crate::mini_message::parse_hex_color;
-use crate::text::{NamedColor, RgbColor, TextComponent};
+use crate::pumpkin_plugin_api::text::{NamedColor, RgbColor, TextComponent};
 
 use crate::mini_message::parser::{Node, Parser};
 

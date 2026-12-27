@@ -7,9 +7,9 @@ pub mod config;
 pub mod mini_message;
 
 pub mod event {
-    use pumpkin_plugin_api_v0_2::{EventKind, Server};
+    use pumpkin_plugin_api::{EventKind, Server};
 
-    pub use pumpkin_plugin_api_v0_2::{
+    pub use pumpkin_plugin_api::{
         EventRef,
         events::{self, Event, EventPriority},
     };
@@ -29,7 +29,7 @@ pub mod event {
     }
 }
 pub mod permission {
-    use pumpkin_plugin_api_v0_2::permission::{Permission, PermissionChild, PermissionDefault};
+    use pumpkin_plugin_api::permission::{Permission, PermissionChild, PermissionDefault};
 
     pub fn permission(
         node: impl Into<String>,
@@ -53,8 +53,8 @@ pub mod permission {
     }
 }
 
-pub use pumpkin_plugin_api_v0_2;
+pub use pumpkin_plugin_api;
 
-pub use pumpkin_plugin_api_v0_2::{
+pub use pumpkin_plugin_api::{
     Context, Plugin, PluginMetadata, Result as PumpkinResult, register_plugin, server::Server,
 };
